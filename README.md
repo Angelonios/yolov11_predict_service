@@ -1,7 +1,7 @@
 # YOLOv11 as a Service
 ## You Only Look Once - YOLO
 
-[YOLO](https://docs.ultralytics.com/) from (Ultralytics)[https://github.com/ultralytics] is one of the best real-time object detection and image segmentation model. It has unmatched performance in terms of speed and accuracy. Also it comes with a framework that allows you to do so much more.
+[YOLO](https://docs.ultralytics.com/) from [Ultralytics](https://github.com/ultralytics) is one of the best real-time object detection and image segmentation model. It has unmatched performance in terms of speed and accuracy. Also it comes with a framework that allows you to do so much more.
 
 ## Containerization of YOLOv11
 
